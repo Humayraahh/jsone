@@ -1,37 +1,61 @@
-let marks = -7;
-if (marks < 0 || marks > 100) {
-    console.log("INVALID MARKS!!");
-    console.log("YOUR GPA DOESN'T EXIST!!");
+let homework = document.getElementById("homework");
+let darkClickBtn = document.getElementById("darkClickBtn");
+let lightClickBtn = document.getElementById("lightClickBtn");
+let hideBtn = document.getElementById("hideBtn")
+
+function dark(){
+  document.body.style.background ="#000"
+  homework.style.color="#fff"
+
 }
-else if (marks>=80 && marks<=100) {
-    console.log("YOUR GRADE IS A+");
-    console.log("YOUR GPA IS 5.00");
+function light(){
+  document.body.style.background ="white"
+  homework.style.color="#000"
+
 }
 
-else if (marks>=70 && marks<80) {
-    console.log("YOUR GRADE IS A");
-    console.log("YOUR GPA IS 4.00");
-}
 
-else if (marks>=60 && marks<70) {
-    console.log("YOUR GRADE IS A-");
-    console.log("YOUR GPA IS 3.50");
-}
+$("#hideBtn").click(function(){
+  $("#homework").hide(2000);
+ 
+});
 
-else if (marks>=50 && marks<60) {
-    console.log("YOUR GRADE IS B");
-    console.log("YOUR GPA IS 3.00");
-}
-else if (marks>=40 && marks<50) {
-    console.log("YOUR GRADE IS C");
-    console.log("YOUR GPA IS 2.00");
-}
-else if (marks>=33 ) {
-    console.log(" YOUR GRADE IS D");
-    console.log("YOUR GPA IS 1.00");
-}
+$("#showBtn").click(function(){
+  $("#homework").show(2000);
+ 
+});
+ 
 
-else {
-    console.log(" YOUR GRADE IS F");
-    console.log("YOUR GPA IS 0.00");
-}
+
+
+$("#showBtn").click(function(){
+  $(".box").show(2000);
+ 
+});
+$("#hideBtn").click(function(){
+  $(".box").hide(2000);
+});
+$("#hideshow").click(function(){
+  $(".box").toggle(2000);
+});
+$("#slideUp").click(function(){
+  $(".box").slideUp(2000);
+});
+$("#slideDown").click(function(){
+  $(".box").slideDown(2000);
+});
+$("#slideUpDown").click(function(){
+  $(".box").slideToggle(2000);
+});
+$("#fadeIn").click(function(){
+  $(".box").fadeIn(2000);
+});
+$("#fadeOut").click(function(){
+  $(".box").fadeOut(2000);
+});
+$("#fadeInOut").click(function(){
+  $(".box").fadeToggle(2000);
+});
+
+
+
